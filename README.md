@@ -8,21 +8,16 @@
 
 <div align="center">
 
+![Awesome Cloud Accounting Software Banner](assets/banner.svg)
 
+<br />
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Accounting-Software?style=flat-square)](https://github.com/ishandutta2007/Awesome-Cloud-Accounting-Software/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Accounting-Software?style=flat-square)](https://github.com/ishandutta2007/Awesome-Cloud-Accounting-Software/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -56,13 +51,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -114,13 +116,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -180,13 +189,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -254,13 +270,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -310,13 +333,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -356,13 +386,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -402,13 +439,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -458,13 +502,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -516,13 +567,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -576,13 +634,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -622,13 +687,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -668,13 +740,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -714,13 +793,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -760,13 +846,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -806,13 +899,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
@@ -876,13 +976,20 @@ Self-hosted, open-source cloud accounting software, automated invoicing platform
 
 ## 📈 Star History
 
-Track the community growth of this curated cloud accounting software directory over time on GitHub.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-Software&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Cloud Accounting Software**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite accounting or bookkeeping tools
+- 📢 **Sharing** it with founders, developers, and finance teams
+
+[![Buy Me a Coffee / Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
