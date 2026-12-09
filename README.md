@@ -30,6 +30,52 @@
 
 ---
 
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.
+
 
 
 # 🚀 Awesome Cloud Accounting Software
@@ -41,6 +87,52 @@
 
 
 ---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.
 
 
 
@@ -61,6 +153,52 @@ This repository tracks the modern cloud accounting software landscape across two
 
 
 ---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.
 
 
 
@@ -90,6 +228,52 @@ This repository tracks the modern cloud accounting software landscape across two
 
 ---
 
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.
+
 
 
 ## 💡 Core Cloud Accounting Software Concepts
@@ -98,7 +282,145 @@ This repository tracks the modern cloud accounting software landscape across two
 
 | Concept / Module | Full Form / Mechanism | Primary Focus |
 
-|:---|:---|:---|
+|:---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.|:---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.|:---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.|
 
 | **Automated Bank Feeds & Reconciliation** | Open Banking, Plaid, Yodlee & Rule-Based Matching | 🔄 Syncing daily checking and credit card transactions directly into a double-entry general ledger with smart categorization rules. |
 
@@ -110,17 +432,109 @@ This repository tracks the modern cloud accounting software landscape across two
 
 ---
 
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.
+
 
 
 ## 📊 Sector Overview & Market Dynamics
 
 
 
-> The global cloud accounting software market is valued at approximately **$22.5 billion–$23.5 billion** in 2026 and is projected to surpass **$35.8 billion–$38.7 billion by 2031–2033** (**8.1%–8.85% CAGR**), with cloud deployments representing over **68% of total accounting software adoption**. Commercial leaders (**Intuit QuickBooks Online**, **Xero**, **Sage**, **Zoho Books**, **FreshBooks**) anchor the SMB ecosystem, while open-source platforms (**Akaunting**, **Odoo**, **ERPNext**, **Invoice Ninja**, **Bigcapital**, **Firefly III**) enable founders and developers to self-host full-featured accounting stacks with zero recurring per-user fees.
+> The global cloud accounting software market is valued at approximately **$22.5 billion–$23.5 billion** in 2026 and is projected to surpass **$35.8 billion–$38.7 billion by 2031–2033** (**8.1%–8.85% CAGR**), with cloud deployments representing over **68% of total accounting software adoption**. The sector is **moderately concentrated** at the top—anchored by commercial SMB leaders (**Intuit QuickBooks Online**, **Xero**, **Sage**, **Zoho Books**, **FreshBooks**)—while remaining **fragmented** across regional tax/compliance niches and self-hosted open-source platforms (**Odoo**, **ERPNext**, **Akaunting**, **Invoice Ninja**, **Bigcapital**, **Firefly III**) that let founders and developers run full-featured accounting stacks with zero recurring per-user fees.
 
 
 
 ---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.
 
 
 
@@ -134,7 +548,283 @@ Below is a detailed comparison of commercial Cloud Accounting Software suites. P
 
 | Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | Core Accounting & Tax Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
 
-|:---|:---|:---|:---|:---|:---|
+|:---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.|:---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.|:---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.|:---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.|:---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.|:---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.|
 
 | **[Intuit QuickBooks Online](https://intuit.com)** | **~$175B+ Parent Market Cap** (NASDAQ: INTU) | 📗 Market-leading SMB cloud accounting suite with automated bank feeds, invoicing, payroll add-ons, and cash flow analytics. | Double-entry GL, AP/AR, inventory tracking, Class/Location reporting, 1099s | **$35/month** (Simple Start; $65 Essentials; $99 Plus; $235 Advanced) | **No permanent free tier**; **30-day free trial** (or promotional discount for first 3 months) |
 
@@ -159,3 +849,49 @@ Below is a detailed comparison of commercial Cloud Accounting Software suites. P
 
 
 ---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source cloud accounting software, automated invoicing platforms, and plain-text double-entry ledger engines sorted by GitHub stars (descending):
+
+| Repository | Stars | Primary Stack | Core Capabilities & Use Case |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Python / JS | Full-suite open-source ERP and cloud accounting with automated bank synchronization, invoicing, and multi-company reporting. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Python / Frappe | Comprehensive open-source ERP featuring double-entry general ledger, multi-currency accounting, cost centers, and tax compliance. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | PHP / Laravel | Self-hosted personal and small-business financial manager supporting double-entry bookkeeping, budgets, and rule-based categorization. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | PHP / Laravel | Open-source invoicing, expense tracking, recurring billing, and client portal built for freelancers and agencies. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | PHP / Laravel | Dedicated free, open-source online accounting software for small businesses with invoicing, expense tracking, and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | PHP / Laravel | Open-source web and mobile invoicing app for freelancers and SMBs with multi-currency support and payment gateway integrations. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Python | Double-entry bookkeeping computer language using plain-text files with Fava web UI support for developer-friendly accounting. |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | TypeScript / Electron | Free, offline-first desktop double-entry accounting software for freelancers and small businesses with clean invoicing and reports. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Haskell | Robust plain-text accounting tool for tracking money, time, and investments via CLI, terminal UI, and web interface. |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | C / C++ | Mature open-source personal and small-business double-entry accounting software with checkbook-style register and scheduled transactions. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | TypeScript / Node.js | Modern open-source cloud accounting and financial management platform with automated bank feeds, invoicing, and real-time reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Go | Programmable, immutable double-entry ledger engine built for fintechs, marketplaces, and high-volume financial workflows. |
+| **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** | [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) | PHP / Symfony | Simple open-source invoicing and client management application designed for freelancers and small businesses. |
+
+---
+
+## 📈 Star History
+
+Track the community growth of this curated cloud accounting software directory over time on GitHub.
+
+---
+
+## 💖 Support
+
+If you find this curated list of **Cloud Accounting Software** and **Open-Source Bookkeeping Tools** helpful, please consider giving the repository a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS accounting platforms, self-hosted bookkeeping tools, or updated pricing/valuation data.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are provided for informational purposes and may change over time. Always verify current terms directly with each cloud accounting vendor or open-source project.
